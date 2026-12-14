@@ -4,29 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇱 IL 01 - xiaohe
+- name: 🇲🇴 MO 01 - xiaohe
   type: vless
-  server: 3642abt.pl4.hopnode.icu
+  server: 60.246.9.58
   port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.hopnode.icu
-  client-fingerprint: firefox
+  servername: senflarelink-node-86rj98.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-86rj98.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇱 IL 01 - xiaohe
+  - 🇲🇴 MO 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇱 IL 01 - xiaohe
+  - 🇲🇴 MO 01 - xiaohe
 rules:
 - MATCH,PROXIES
